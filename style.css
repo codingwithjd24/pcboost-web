@@ -98,3 +98,11 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
   section { padding-top: 80px; }
   .hero { padding-top: 40px; }
 }
+
+/* download section */
+.dl-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 20px; margin-top: 40px; align-items: start; }
+.steps { margin: 0 0 24px; padding-left: 22px; }
+.steps li { padding: 8px 0 8px 6px; color: #cfd5e2; }
+.steps li b { color: var(--text); font-weight: 600; }
+.dl-grid .panel p { color: #cfd5e2; margin: 0 0 12px; }
+@media (max-width: 860px) { .dl-grid { grid-template-columns: 1fr; } }
